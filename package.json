@@ -1,0 +1,33 @@
+{
+  "name": "rangelens-solana",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RangeLens — Solana Concentrated-LP Risk Planner & Wallet Execution-Quality Workbench powered by CoinGecko Analyst API and live Solana Mainnet binary account decoding.",
+  "scripts": {
+    "dev": "next dev -p 3040",
+    "build": "next build",
+    "start": "next start -p 3040",
+    "lint": "next lint",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "capture:snapshot": "tsx scripts/capture-snapshot.ts"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.0",
+    "lucide-react": "^0.468.0",
+    "next": "^15.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/react": "^19.0.6",
+    "@types/react-dom": "^19.0.3",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  }
+}
